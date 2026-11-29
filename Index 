@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Cách uống nước đúng cách</title>
+</head>
+<body>
+
+    <h1>CÁCH UỐNG NƯỚC ĐÚNG CÁCH</h1>
+
+    <h2>1. Uống nước thường xuyên</h2>
+    <p>Uống nước đều đặn trong ngày, không nên đợi đến khi khát mới uống.</p>
+
+    <h2>2. Uống từng ngụm nhỏ</h2>
+    <p>Nên uống từ từ, từng ngụm nhỏ.</p>
+
+    <h2>3. Uống nước sau khi thức dậy</h2>
+    <p>Sau khi thức dậy, có thể uống một cốc nước để bổ sung nước cho cơ thể.</p>
+
+    <h2>4. Uống nước khi vận động</h2>
+    <p>Bổ sung nước trước, trong và sau khi vận động.</p>
+
+    <h2>5. Không uống quá nhiều nước cùng lúc</h2>
+    <p>Chia lượng nước thành nhiều lần trong ngày.</p>
+
+    <h2>6. Lựa chọn nước uống an toàn</h2>
+    <p>Ưu tiên nước sạch, nước đun sôi để nguội.</p>
+
+    <hr>
+
+    <h3>THÔNG ĐIỆP</h3>
+    <p>Uống nước đúng cách mỗi ngày để duy trì sức khỏe!</p>
+
+    <h3>TÀI LIỆU THAM KHẢO</h3>
+    <p>
+        Tìm hiểu thêm về sức khỏe và nước uống tại:
+        <a href="https://www.who.int/health-topics/drinking-water"
+           target="_blank">
+           Tổ chức Y tế Thế giới (WHO)
+        </a>
+    </p>
+
+    <p><b>Người thực hiện: Lê Công Thành Trung</b></p>
+
+</body>
+</html>
